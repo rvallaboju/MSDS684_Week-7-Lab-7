@@ -1,0 +1,6 @@
+numpy
+matplotlib
+gymnasium[toy-text]
+# Optional for extension
+ torch
+ torchvision
